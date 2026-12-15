@@ -5,7 +5,7 @@ import os
 STATUS = (
     "Status: quick fix complete. It only took a full service rewrite, two "
     "database migrations, and renaming the file I was told not to touch. "
-    "Day three. Shipping now, exactly as estimated."
+    "Day three. Shipping now, right on the estimate I just revised."
 )
 
 
